@@ -53,3 +53,15 @@ The grey circle represents the starting point of cars in which all cars will sta
 The green circle represents the finish line/goal for cars
 
 Try to minimize the amount of circles you have to place! The less circles, the faster the program runs!
+
+
+## Installation
+<p>Ensure you have the latest version of Python installed</p>
+
+<p>Install the Requirements</p>
+
+```
+pip install -r requirements.txt
+```
+
+<p>run either Racingsim.py or MapInterpreter.py using python or python3</p>
