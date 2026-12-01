@@ -1,0 +1,2 @@
+pygame
+neat-python=2.0.0
